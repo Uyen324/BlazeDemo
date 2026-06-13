@@ -1,0 +1,17 @@
+{
+    // Cấu hình cho extension Cucumber chính thức (CucumberOpen.cucumber-official)
+    "cucumber.features": [
+        "src/test/resources/features/**/*.feature"
+    ],
+    "cucumber.glue": [
+        "src/test/java/com/example/steps/**/*.java"
+    ],
+
+    // Cấu hình cho extension Cucumber (Gherkin) Full Support (alexcrews.cucumberautocomplete)
+    "cucumberautocomplete.steps": [
+        "src/test/java/com/example/steps/*.java"
+    ],
+    "cucumberautocomplete.syncfeatures": "src/test/resources/features/*.feature",
+    "cucumberautocomplete.strictGherkinCompletion": true,
+    "cucumberautocomplete.partsbrand": true
+}
